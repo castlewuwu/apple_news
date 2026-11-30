@@ -6,6 +6,7 @@
 
 ### 周报汇总
 
+- [周报 2026-11-30](./weekly/2026-11-30.md) - 📱本周重点：三款新iPhone明年初发布（iPhone 18/18e/Air 2路线图）、(PRODUCT)RED四款红色产品回归、Cyber Week创纪录折扣（AirPods Pro 3降至$149）、macOS 27.3新功能预览（Live Activities/Safari垂直标签/Markdown渲染）、19英寸折叠iPad仍在开发（售价或达$5000）、iPhone 20 Pro陶瓷限量版曝光、iPod nano成功移植iOS
 - [周报 2026-11-23](./weekly/2026-11-23.md) - 📱本周重点：iPhone Duo Face Unlock功能发布（iOS 27.3）、AirPods Pro 3黑五特价$169创历史新低、苹果2027年产品路线图（iPhone 20 Pro、智能眼镜等18款新品）、Black Friday促销活动启动、Siri团队裁员分析、MacBook Neo 2预计2027年3月发布 - 📱本周重点：Apple TV 4K第四代发布($299,A19芯片,Siri AI)、HomeView智能显示器发售($299)、tvOS 27.2.1旧款Apple TV获Siri AI、智能眼镜战略依赖Siri AI、AirPods Pro 3折扣$70
 - [周报 2026-11-09](./weekly/2026-11-09.md) - 📱本周重点：MacBook Pro with PROLED正式到货(首款触屏Mac)、iOS 27.3测试版(Apple Music Selfie Sing)、Siri AI代理化计划、iPhone Duo 100K+应用优化、MacBook Neo 2预期销量翻倍
 - [周报 2026-11-02](./weekly/2026-11-02.md) - 📱本周重点：OLED MacBook Pro发布(首款触屏Mac)、OLED iPad mini(首款防水iPad)、M6 MacBook Pro/iMac更新、iPhone Duo内屏开裂问题
