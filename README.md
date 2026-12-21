@@ -6,6 +6,7 @@
 
 ### 周报汇总
 
+- [周报 2026-12-21](./weekly/2026-12-21.md) - 📱本周重点：iOS 27.3/macOS Golden Gate 27.3正式发布（Safari垂直标签/Siri AI增强/Health全新设计）、iOS 27.4 Beta 1推送、iPhone 18取消摄像头凸起+iPhone 18e升级6.3英寸Dynamic Island（共享chassis/A20芯片/C2调制解调器）、Siri团队构建设备端AI代理、Apple Watch Siri Recap/Live Rewind因隐私争议延迟、2.5亿美元Siri集体诉讼索赔截止、日本开放第三方智能手表互通、AirPods Max 3前瞻2027年轻量化
 - [周报 2026-12-14](./weekly/2026-12-14.md) - 📱本周重点：iOS 27.3 RC推送（Safari垂直标签/自适应暗黑模式/Siri AI应用内操作/全新Health应用/StandBy大改版）、Apple Watch 2027全面重新设计+watchOS 28根本性重构、iPhone 20 Pro 3D打印钛合金（刚性+30%/抗冲击+80%）、2027年曲面+平面双路线iPhone Pro、机器人HomeView机械臂2027发布、iPhone Duo六周体验回顾、Jony Ive全玻璃iPhone专利再获批、菌丝体仿皮新材料探索、HomeView 27.3支持第三方AI应用
 - [周报 2026-12-07](./weekly/2026-12-07.md) - 📱本周重点：Craig Federighi反对全面重构iOS、iPhone Duo维修零件短缺、HomeView缺货至2月、iPhone 18三重大升级（A20/9GB RAM/4430mAh电池）、M5 Mac Studio Display XDR 120Hz卡顿Bug、菌丝体仿皮新材料替代TechWoven、2027年初7款新品路线图、iOS 27.3公测Beta 3
 - [周报 2026-11-30](./weekly/2026-11-30.md) - 📱本周重点：三款新iPhone明年初发布（iPhone 18/18e/Air 2路线图）、(PRODUCT)RED四款红色产品回归、Cyber Week创纪录折扣（AirPods Pro 3降至$149）、macOS 27.3新功能预览（Live Activities/Safari垂直标签/Markdown渲染）、19英寸折叠iPad仍在开发（售价或达$5000）、iPhone 20 Pro陶瓷限量版曝光、iPod nano成功移植iOS
