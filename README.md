@@ -6,6 +6,7 @@
 
 ### 周报汇总
 
+- [周报 2026-12-28](./weekly/2026-12-28.md) - 📱本周重点：iOS 27.3.1紧急安全更新（MobileBackup漏洞/Private Relay回归Bug）、iOS 27.4修订版Beta 1（Safari图片搜索/Siri AI语音调节/Apple Music对话式AI搜索）、iPhone 20 Pro更宽+更大电池（V73/V74代号）、iPhone 20 Pro设计缩减原因（螺丝cracking玻璃）、iPhone 20更薄+重新设计MagSafe双磁铁环、iPhone Air 2前瞻（A20 Pro/双摄/均热板/3500mAh）、iPhone Duo 2采用iPhone 18 Pro风格相机平台、Apple Health $119血液检测深度评测、Apple Watch Ultra 3降至$499历史新低、日本新年AirTag盲盒促销、watchOS 27.4 Beta重新包含Siri Recap/Live Rewind
 - [周报 2026-12-21](./weekly/2026-12-21.md) - 📱本周重点：iOS 27.3/macOS Golden Gate 27.3正式发布（Safari垂直标签/Siri AI增强/Health全新设计）、iOS 27.4 Beta 1推送、iPhone 18取消摄像头凸起+iPhone 18e升级6.3英寸Dynamic Island（共享chassis/A20芯片/C2调制解调器）、Siri团队构建设备端AI代理、Apple Watch Siri Recap/Live Rewind因隐私争议延迟、2.5亿美元Siri集体诉讼索赔截止、日本开放第三方智能手表互通、AirPods Max 3前瞻2027年轻量化
 - [周报 2026-12-14](./weekly/2026-12-14.md) - 📱本周重点：iOS 27.3 RC推送（Safari垂直标签/自适应暗黑模式/Siri AI应用内操作/全新Health应用/StandBy大改版）、Apple Watch 2027全面重新设计+watchOS 28根本性重构、iPhone 20 Pro 3D打印钛合金（刚性+30%/抗冲击+80%）、2027年曲面+平面双路线iPhone Pro、机器人HomeView机械臂2027发布、iPhone Duo六周体验回顾、Jony Ive全玻璃iPhone专利再获批、菌丝体仿皮新材料探索、HomeView 27.3支持第三方AI应用
 - [周报 2026-12-07](./weekly/2026-12-07.md) - 📱本周重点：Craig Federighi反对全面重构iOS、iPhone Duo维修零件短缺、HomeView缺货至2月、iPhone 18三重大升级（A20/9GB RAM/4430mAh电池）、M5 Mac Studio Display XDR 120Hz卡顿Bug、菌丝体仿皮新材料替代TechWoven、2027年初7款新品路线图、iOS 27.3公测Beta 3
